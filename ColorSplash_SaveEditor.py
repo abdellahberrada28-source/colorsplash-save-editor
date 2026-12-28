@@ -37,8 +37,10 @@ else:
     HERE = os.path.dirname(os.path.abspath(__file__))
 BACKUP_DIR = os.path.join(HERE, "backups")
 APPDATA = os.environ.get("APPDATA", "")
-REFERENCE_PATH = os.path.join(APPDATA, "Cemu", "graphicPacks",
-                              "PaperMarioColorSplash_Cheats", "Card_IDs_Reference.txt")
+REFERENCE_PATH = os.path.join(HERE, "Card_IDs_Reference.txt")
+if not os.path.isfile(REFERENCE_PATH):  # fall back to the copy in the Cemu graphic pack
+    REFERENCE_PATH = os.path.join(APPDATA, "Cemu", "graphicPacks",
+                                  "PaperMarioColorSplash_Cheats", "Card_IDs_Reference.txt")
 SAVE_GLOB = os.path.join(APPDATA, "Cemu", "mlc01", "usr", "save",
                          "00050000", "1f600b00", "user", "*", "data*.bin")
 

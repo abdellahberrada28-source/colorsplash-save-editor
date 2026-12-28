@@ -10,7 +10,7 @@ A save editor for Paper Mario: Color Splash (**EU v0**, Title ID `000500001F600B
 
 The editor writes a timestamped copy of your save to `backups/` before changing it.
 
-Card names come from `Card_IDs_Reference.txt`, which is not included. Without it the editor shows internal card names and the card picker is empty.
+Card names come from `Card_IDs_Reference.txt`. Keep it in the same folder as the script.
 
 ## Disclaimer
 

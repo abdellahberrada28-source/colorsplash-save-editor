@@ -1,0 +1,372 @@
+Paper Mario: Color Splash (EU v0) - card list
+
+================================================================================================
+BATTLE CARDS  (120 entries)
+================================================================================================
+   ID    hex  English name                   Painted    Internal name                    PrcA PrcB
+   95  0x05f  Worn-Out Jump                  unpainted  PNL_SMALL_JUMP                      2    1
+   96  0x060  Worn-Out Jump x3               unpainted  PNL_SMALL_JUMPX3                   12    6
+   97  0x061  Worn-Out Jump x5               unpainted  PNL_SMALL_JUMPX5                   25   13
+   98  0x062  Jump                           unpainted  PNL_JUMP                            5    3
+   99  0x063  Jump x2                        unpainted  PNL_JUMPX2                         15    8
+  100  0x064  Jump x3                        unpainted  PNL_JUMPX3                         30   15
+  101  0x065  Big Jump                       unpainted  PNL_BIG_JUMP                       15    8
+  102  0x066  Big Jump x2                    unpainted  PNL_BIG_JUMPX2                     40   20
+  103  0x067  Huge Jump                      unpainted  PNL_SUPERBIG_JUMP                  36   18
+  104  0x068  Hopslipper                     unpainted  PNL_SPRING_JUMP                     5    3
+  105  0x069  Hopslipper x2                  unpainted  PNL_SPRING_JUMPX2                  12    6
+  106  0x06a  Hopslipper x3                  unpainted  PNL_SPRING_JUMPX3                  24   12
+  107  0x06b  Big Hopslipper                 unpainted  PNL_BIG_SPRING_JUMP                20   10
+  108  0x06c  Huge Hopslipper                unpainted  PNL_SUPERBIG_SPRING_JUMP           30   15
+  109  0x06d  Iron Jump                      unpainted  PNL_IRON_JUMP                       6    3
+  110  0x06e  Iron Jump x2                   unpainted  PNL_IRON_JUMPX2                    20   10
+  111  0x06f  Iron Jump x3                   unpainted  PNL_IRON_JUMPX3                    35   18
+  112  0x070  Big Iron Jump                  unpainted  PNL_BIG_IRON_JUMP                  20   10
+  113  0x071  Huge Iron Jump                 unpainted  PNL_SUPERBIG_IRON_JUMP             45   23
+  114  0x072  Line Jump                      unpainted  PNL_LINE_JUMP                      20   10
+  115  0x073  Big Line Jump                  unpainted  PNL_BIG_LINE_JUMP                  50   25
+  116  0x074  Huge Line Jump                 unpainted  PNL_SUPERBIG_LINE_JUMP             80   40
+  117  0x075  Spin Jump                      unpainted  PNL_SPIN_JUMP                      10    5
+  118  0x076  Big Spin Jump                  unpainted  PNL_BIG_SPIN_JUMP                  20   10
+  119  0x077  Worn-Out Hammer                unpainted  PNL_SMALL_HAMMER                    3    2
+  120  0x078  Worn-Out Hammer x3             unpainted  PNL_SMALL_HAMMERX3                 18    9
+  121  0x079  Worn-Out Hammer x5             unpainted  PNL_SMALL_HAMMERX5                 35   18
+  122  0x07a  Hammer                         unpainted  PNL_HAMMER                          5    3
+  123  0x07b  Hammer x2                      unpainted  PNL_HAMMERX2                       16    8
+  124  0x07c  Hammer x3                      unpainted  PNL_HAMMERX3                       30   15
+  125  0x07d  Big Hammer                     unpainted  PNL_BIG_HAMMER                     18    9
+  126  0x07e  Big Hammer x2                  unpainted  PNL_BIG_HAMMERX2                   50   25
+  127  0x07f  Huge Hammer                    unpainted  PNL_SUPERBIG_HAMMER                52   26
+  128  0x080  Eekhammer                      unpainted  PNL_PICO_HAMMER                     5    3
+  129  0x081  Eekhammer x2                   unpainted  PNL_PICO_HAMMERX2                  15    8
+  130  0x082  Eekhammer x3                   unpainted  PNL_PICO_HAMMERX3                  30   15
+  131  0x083  Big Eekhammer                  unpainted  PNL_BIG_PICO_HAMMER                15    8
+  132  0x084  Big Eekhammer x2               unpainted  PNL_BIG_PICO_HAMMERX2              40   20
+  133  0x085  Huge Eekhammer                 unpainted  PNL_SUPERBIG_PICO_HAMMER           45   23
+  134  0x086  KO Hammer                      unpainted  PNL_ROLLING_HAMMER                  7    4
+  135  0x087  Big KO Hammer                  unpainted  PNL_BIG_ROLLING_HAMMER             16    8
+  136  0x088  Huge KO Hammer                 unpainted  PNL_SUPERBIG_ROLLING_HAMMER        35   18
+  137  0x089  Hurlhammer                     unpainted  PNL_THROW_HAMMER                   15    8
+  138  0x08a  Hurlhammer x2                  unpainted  PNL_THROW_HAMMERX2                 50   25
+  139  0x08b  Hurlhammer x3                  unpainted  PNL_THROW_HAMMERX3                 80   40
+  140  0x08c  Big Hurlhammer                 unpainted  PNL_BIG_THROW_HAMMER               50   25
+  141  0x08d  Huge Hurlhammer                unpainted  PNL_SUPERBIG_THROW_HAMMER         100   50
+  142  0x08e  Blazehammer                    unpainted  PNL_FIRE_HAMMER                    15    8
+  143  0x08f  Fire Flower                    unpainted  PNL_FIRE_FLOWER                    40   20
+  144  0x090  Big Fire Flower                unpainted  PNL_BIG_FIRE_FLOWER                80   40
+  145  0x091  Ice Flower                     unpainted  PNL_ICE_FLOWER                     40   20
+  146  0x092  Big Ice Flower                 unpainted  PNL_BIG_ICE_FLOWER                 80   40
+  147  0x093  POW Block                      unpainted  PNL_POW_BLOCK                      30   15
+  148  0x094  Mushroom                       unpainted  PNL_KINOKO                          5    3
+  149  0x095  Big Mushroom                   unpainted  PNL_BIG_KINOKO                     20   10
+  150  0x096  Mega Mushroom                  unpainted  PNL_SUPERBIG_KINOKO                35   18
+  151  0x097  1-Up Mushroom                  unpainted  PNL_1UP_KINOKO                    100   50
+  152  0x098  Tail                           unpainted  PNL_TAIL                           16    8
+  153  0x099  Spike Helmet                   unpainted  PNL_TOGE_HAT                       16    8
+  154  0x09a  Frog Suit                      unpainted  PNL_FROG                           16    8
+  243  0x0f3  Worn-Out Jump                  100%       PNL_SMALL_JUMP_100                 10    5
+  244  0x0f4  Worn-Out Jump x3               100%       PNL_SMALL_JUMPX3_100               50   25
+  245  0x0f5  Worn-Out Jump x5               100%       PNL_SMALL_JUMPX5_100              120   60
+  246  0x0f6  Jump                           100%       PNL_JUMP_100                       20   10
+  247  0x0f7  Jump x2                        100%       PNL_JUMPX2_100                     65   33
+  248  0x0f8  Jump x3                        100%       PNL_JUMPX3_100                    120   60
+  249  0x0f9  Big Jump                       100%       PNL_BIG_JUMP_100                   60   30
+  250  0x0fa  Big Jump x2                    100%       PNL_BIG_JUMPX2_100                170   85
+  251  0x0fb  Huge Jump                      100%       PNL_SUPERBIG_JUMP_100             170   85
+  252  0x0fc  Hopslipper                     100%       PNL_SPRING_JUMP_100                15    8
+  253  0x0fd  Hopslipper x2                  100%       PNL_SPRING_JUMPX2_100              45   23
+  254  0x0fe  Hopslipper x3                  100%       PNL_SPRING_JUMPX3_100              90   45
+  255  0x0ff  Big Hopslipper                 100%       PNL_BIG_SPRING_JUMP_100            60   30
+  256  0x100  Huge Hopslipper                100%       PNL_SUPERBIG_SPRING_JUMP_100      150   75
+  257  0x101  Iron Jump                      100%       PNL_IRON_JUMP_100                  22   11
+  258  0x102  Iron Jump x2                   100%       PNL_IRON_JUMPX2_100                75   38
+  259  0x103  Iron Jump x3                   100%       PNL_IRON_JUMPX3_100               140   70
+  260  0x104  Big Iron Jump                  100%       PNL_BIG_IRON_JUMP_100              70   35
+  261  0x105  Huge Iron Jump                 100%       PNL_SUPERBIG_IRON_JUMP_100        200  100
+  262  0x106  Line Jump                      100%       PNL_LINE_JUMP_100                  90   45
+  263  0x107  Big Line Jump                  100%       PNL_BIG_LINE_JUMP_100             250  125
+  264  0x108  Huge Line Jump                 100%       PNL_SUPERBIG_LINE_JUMP_100        300  150
+  265  0x109  Spin Jump                      100%       PNL_SPIN_JUMP_100                  30   15
+  266  0x10a  Big Spin Jump                  100%       PNL_BIG_SPIN_JUMP_100              80   40
+  267  0x10b  Worn-Out Hammer                100%       PNL_SMALL_HAMMER_100               12    6
+  268  0x10c  Worn-Out Hammer x3             100%       PNL_SMALL_HAMMERX3_100             75   38
+  269  0x10d  Worn-Out Hammer x5             100%       PNL_SMALL_HAMMERX5_100            165   83
+  270  0x10e  Hammer                         100%       PNL_HAMMER_100                     20   10
+  271  0x10f  Hammer x2                      100%       PNL_HAMMERX2_100                   70   35
+  272  0x110  Hammer x3                      100%       PNL_HAMMERX3_100                  130   65
+  273  0x111  Big Hammer                     100%       PNL_BIG_HAMMER_100                 75   38
+  274  0x112  Big Hammer x2                  100%       PNL_BIG_HAMMERX2_100              230  115
+  275  0x113  Huge Hammer                    100%       PNL_SUPERBIG_HAMMER_100           250  125
+  276  0x114  Eekhammer                      100%       PNL_PICO_HAMMER_100                20   10
+  277  0x115  Eekhammer x2                   100%       PNL_PICO_HAMMERX2_100              65   33
+  278  0x116  Eekhammer x3                   100%       PNL_PICO_HAMMERX3_100             120   60
+  279  0x117  Big Eekhammer                  100%       PNL_BIG_PICO_HAMMER_100            60   30
+  280  0x118  Big Eekhammer x2               100%       PNL_BIG_PICO_HAMMERX2_100         180   90
+  281  0x119  Huge Eekhammer                 100%       PNL_SUPERBIG_PICO_HAMMER_100      200  100
+  282  0x11a  KO Hammer                      100%       PNL_ROLLING_HAMMER_100             28   14
+  283  0x11b  Big KO Hammer                  100%       PNL_BIG_ROLLING_HAMMER_100         70   35
+  284  0x11c  Huge KO Hammer                 100%       PNL_SUPERBIG_ROLLING_HAMMER_100   170   85
+  285  0x11d  Hurlhammer                     100%       PNL_THROW_HAMMER_100               65   33
+  286  0x11e  Hurlhammer x2                  100%       PNL_THROW_HAMMERX2_100            200  100
+  287  0x11f  Hurlhammer x3                  100%       PNL_THROW_HAMMERX3_100            300  150
+  288  0x120  Big Hurlhammer                 100%       PNL_BIG_THROW_HAMMER_100          250  125
+  289  0x121  Huge Hurlhammer                100%       PNL_SUPERBIG_THROW_HAMMER_100     350  175
+  290  0x122  Blazehammer                    100%       PNL_FIRE_HAMMER_100                60   30
+  291  0x123  Fire Flower                    100%       PNL_FIRE_FLOWER_100               200  100
+  292  0x124  Big Fire Flower                100%       PNL_BIG_FIRE_FLOWER_100           300  150
+  293  0x125  Ice Flower                     100%       PNL_ICE_FLOWER_100                200  100
+  294  0x126  Big Ice Flower                 100%       PNL_BIG_ICE_FLOWER_100            300  150
+  295  0x127  POW Block                      100%       PNL_POW_BLOCK_100                 100   50
+  296  0x128  Mushroom                       100%       PNL_KINOKO_100                     20   10
+  297  0x129  Big Mushroom                   100%       PNL_BIG_KINOKO_100                 70   35
+  298  0x12a  Mega Mushroom                  100%       PNL_SUPERBIG_KINOKO_100           150   75
+  299  0x12b  1-Up Mushroom                  100%       PNL_1UP_KINOKO_100                300  150
+  300  0x12c  Tail                           100%       PNL_TAIL_100                       80   40
+  301  0x12d  Spike Helmet                   100%       PNL_TOGE_HAT_100                   80   40
+  302  0x12e  Frog Suit                      100%       PNL_FROG_100                       80   40
+
+================================================================================================
+ENEMY CARDS  (144 entries)
+================================================================================================
+   ID    hex  English name                   Painted    Internal name                    PrcA PrcB
+  303  0x12f  Goomba                         unpainted  PNL_KUR                             0    1
+  304  0x130  Bone Goomba                    unpainted  PNL_HKUR                            0    1
+  305  0x131  Paragoomba                     unpainted  PNL_PKUR                            0    1
+  306  0x132  Koopa Troopa                   unpainted  PNL_NOK                             0   10
+  307  0x133  Koopa Paratroopa               unpainted  PNL_PAT                             0   10
+  308  0x134  Red Shy Guy                    unpainted  PNL_HEI_R                           0    3
+  309  0x135  Green Shy Guy                  unpainted  PNL_HEI_G                           0    3
+  310  0x136  Blue Shy Guy                   unpainted  PNL_HEI_B                           0    3
+  311  0x137  Yellow Shy Guy                 unpainted  PNL_HEI_Y                           0    3
+  312  0x138  Pink Shy Guy                   unpainted  PNL_HEI_P                           0    3
+  313  0x139  Red Spike Guy                  unpainted  PNL_TOGE_HEI_R                      0    3
+  314  0x13a  Green Spike Guy                unpainted  PNL_TOGE_HEI_G                      0    3
+  315  0x13b  Blue Spike Guy                 unpainted  PNL_TOGE_HEI_B                      0    3
+  316  0x13c  Yellow Spike Guy               unpainted  PNL_TOGE_HEI_Y                      0    3
+  317  0x13d  Pink Spike Guy                 unpainted  PNL_TOGE_HEI_P                      0    3
+  318  0x13e  Red Slurp Guy                  unpainted  PNL_STHEI_R                         0    3
+  319  0x13f  Blue Slurp Guy                 unpainted  PNL_STHEI_B                         0    3
+  320  0x140  Yellow Slurp Guy               unpainted  PNL_STHEI_Y                         0    3
+  321  0x141  Red Roller Guy                 unpainted  PNL_RLG_HEI_R                       0    3
+  322  0x142  Green Roller Guy               unpainted  PNL_RLG_HEI_G                       0    3
+  323  0x143  Pink Roller Guy                unpainted  PNL_RLG_HEI_P                       0    3
+  324  0x144  The Shy Bandit                 unpainted  PNL_DHEI                            0    3
+  325  0x145  Sombrero Guy                   unpainted  PNL_SHEI_R                          0    3
+  326  0x146  Red Snifit                     unpainted  PNL_MUC_R                           0    3
+  327  0x147  Blue Snifit                    unpainted  PNL_MUC_B                           0    3
+  328  0x148  Yellow Snifit                  unpainted  PNL_MUC_Y                           0    3
+  329  0x149  Green Snifit                   unpainted  PNL_MUC_G                           0    3
+  330  0x14a  Pink Snifit                    unpainted  PNL_MUC_P                           0    3
+  331  0x14b  Red Spike Snifit               unpainted  PNL_TOGE_MUC_R                      0    3
+  332  0x14c  Blue Spike Snifit              unpainted  PNL_TOGE_MUC_B                      0    3
+  333  0x14d  Yellow Spike Snifit            unpainted  PNL_TOGE_MUC_Y                      0    3
+  334  0x14e  Green Spike Snifit             unpainted  PNL_TOGE_MUC_G                      0    3
+  335  0x14f  Pink Spike Snifit              unpainted  PNL_TOGE_MUC_P                      0    3
+  336  0x150  Red Slurp Snifit               unpainted  PNL_STMUC_R                         0    3
+  337  0x151  Blue Slurp Snifit              unpainted  PNL_STMUC_B                         0    3
+  338  0x152  Yellow Slurp Snifit            unpainted  PNL_STMUC_Y                         0    3
+  339  0x153  Spike                          unpainted  PNL_GBN                             0   10
+  340  0x154  Buzzy Beetle                   unpainted  PNL_MET                             0   10
+  341  0x155  Spike Top                      unpainted  PNL_TMET                            0   10
+  342  0x156  Spiny                          unpainted  PNL_TGZ                             0   10
+  343  0x157  Swoop                          unpainted  PNL_BSA                             0   10
+  344  0x158  Dry Bones                      unpainted  PNL_KRN                             0   10
+  345  0x159  Cheep Cheep                    unpainted  PNL_PUK                             0   10
+  346  0x15a  Bob-omb                        unpainted  PNL_BOM                             0   10
+  347  0x15b  Pokey                          unpainted  PNL_SNB                             0   10
+  348  0x15c  Green Pokey                    unpainted  PNL_SNB_G                           0   10
+  349  0x15d  Fire Piranha Plant             unpainted  PNL_PKF                             0   10
+  350  0x15e  Ptooie                         unpainted  PNL_FPK                             0   10
+  351  0x15f  Hammer Bro                     unpainted  PNL_HBRS                            0   30
+  352  0x160  Boomerang Bro                  unpainted  PNL_BBRS                            0   30
+  353  0x161  Fire Bro                       unpainted  PNL_FBRS                            0   30
+  354  0x162  Ice Bro                        unpainted  PNL_IBRS                            0   30
+  355  0x163  Juggler Bro                    unpainted  PNL_JHBRS                           0   30
+  356  0x164  Circus Bro                     unpainted  PNL_JBBRS                           0   30
+  357  0x165  Sledge Bro                     unpainted  PNL_MBRS                            0   30
+  358  0x166  Kamek                          unpainted  PNL_KMK                             0  300
+  359  0x167  Blooper                        unpainted  PNL_GES                             0   10
+  360  0x168  Boo                            unpainted  PNL_TRS                             0   10
+  361  0x169  Fuzzy                          unpainted  PNL_CBN                             0   10
+  362  0x16a  Scaredy Rat                    unpainted  PNL_CHU                             0   10
+  363  0x16b  Ninji                          unpainted  PNL_HKN                             0   10
+  364  0x16c  Rocky Wrench                   unpainted  PNL_POO                             0   10
+  365  0x16d  Lava Bubble                    unpainted  PNL_BBL                             0   10
+  366  0x16e  Dino Rhino                     unpainted  PNL_LIT                             0   10
+  367  0x16f  Morton                         unpainted  PNL_MTN                             0  300
+  368  0x170  Iggy                           unpainted  PNL_IGY                             0  300
+  369  0x171  Ludwig                         unpainted  PNL_LDW                             0  300
+  370  0x172  Wendy                          unpainted  PNL_WDY                             0  300
+  371  0x173  Larry                          unpainted  PNL_LAR                             0  300
+  372  0x174  Lemmy                          unpainted  PNL_LMY                             0  300
+  373  0x175  Roy                            unpainted  PNL_ROY                             0  300
+  374  0x176  Black Bowser's Castle          unpainted  PNL_KPA                             0  300
+  375  0x177  Goomba                         100%       PNL_KUR_100                         0    1
+  376  0x178  Bone Goomba                    100%       PNL_HKUR_100                        0    1
+  377  0x179  Paragoomba                     100%       PNL_PKUR_100                        0    1
+  378  0x17a  Koopa Troopa                   100%       PNL_NOK_100                         0   10
+  379  0x17b  Koopa Paratroopa               100%       PNL_PAT_100                         0   10
+  380  0x17c  Red Shy Guy                    100%       PNL_HEI_R_100                       0    3
+  381  0x17d  Green Shy Guy                  100%       PNL_HEI_G_100                       0    3
+  382  0x17e  Blue Shy Guy                   100%       PNL_HEI_B_100                       0    3
+  383  0x17f  Yellow Shy Guy                 100%       PNL_HEI_Y_100                       0    3
+  384  0x180  Pink Shy Guy                   100%       PNL_HEI_P_100                       0    3
+  385  0x181  Red Spike Guy                  100%       PNL_TOGE_HEI_R_100                  0    3
+  386  0x182  Green Spike Guy                100%       PNL_TOGE_HEI_G_100                  0    3
+  387  0x183  Blue Spike Guy                 100%       PNL_TOGE_HEI_B_100                  0    3
+  388  0x184  Yellow Spike Guy               100%       PNL_TOGE_HEI_Y_100                  0    3
+  389  0x185  Pink Spike Guy                 100%       PNL_TOGE_HEI_P_100                  0    3
+  390  0x186  Red Slurp Guy                  100%       PNL_STHEI_R_100                     0    3
+  391  0x187  Blue Slurp Guy                 100%       PNL_STHEI_B_100                     0    3
+  392  0x188  Yellow Slurp Guy               100%       PNL_STHEI_Y_100                     0    3
+  393  0x189  Red Roller Guy                 100%       PNL_RLG_HEI_R_100                   0    3
+  394  0x18a  Green Roller Guy               100%       PNL_RLG_HEI_G_100                   0    3
+  395  0x18b  Pink Roller Guy                100%       PNL_RLG_HEI_P_100                   0    3
+  396  0x18c  The Shy Bandit                 100%       PNL_DHEI_100                        0    3
+  397  0x18d  Sombrero Guy                   100%       PNL_SHEI_R_100                      0    3
+  398  0x18e  Red Snifit                     100%       PNL_MUC_R_100                       0    3
+  399  0x18f  Blue Snifit                    100%       PNL_MUC_B_100                       0    3
+  400  0x190  Yellow Snifit                  100%       PNL_MUC_Y_100                       0    3
+  401  0x191  Green Snifit                   100%       PNL_MUC_G_100                       0    3
+  402  0x192  Pink Snifit                    100%       PNL_MUC_P_100                       0    3
+  403  0x193  Red Spike Snifit               100%       PNL_TOGE_MUC_R_100                  0    3
+  404  0x194  Blue Spike Snifit              100%       PNL_TOGE_MUC_B_100                  0    3
+  405  0x195  Yellow Spike Snifit            100%       PNL_TOGE_MUC_Y_100                  0    3
+  406  0x196  Green Spike Snifit             100%       PNL_TOGE_MUC_G_100                  0    3
+  407  0x197  Pink Spike Snifit              100%       PNL_TOGE_MUC_P_100                  0    3
+  408  0x198  Red Slurp Snifit               100%       PNL_STMUC_R_100                     0    3
+  409  0x199  Blue Slurp Snifit              100%       PNL_STMUC_B_100                     0    3
+  410  0x19a  Yellow Slurp Snifit            100%       PNL_STMUC_Y_100                     0    3
+  411  0x19b  Spike                          100%       PNL_GBN_100                         0   10
+  412  0x19c  Buzzy Beetle                   100%       PNL_MET_100                         0   10
+  413  0x19d  Spike Top                      100%       PNL_TMET_100                        0   10
+  414  0x19e  Spiny                          100%       PNL_TGZ_100                         0   10
+  415  0x19f  Swoop                          100%       PNL_BSA_100                         0   10
+  416  0x1a0  Dry Bones                      100%       PNL_KRN_100                         0   10
+  417  0x1a1  Cheep Cheep                    100%       PNL_PUK_100                         0   10
+  418  0x1a2  Bob-omb                        100%       PNL_BOM_100                         0   10
+  419  0x1a3  Pokey                          100%       PNL_SNB_100                         0   10
+  420  0x1a4  Green Pokey                    100%       PNL_SNB_G_100                       0   10
+  421  0x1a5  Fire Piranha Plant             100%       PNL_PKF_100                         0   10
+  422  0x1a6  Ptooie                         100%       PNL_FPK_100                         0   10
+  423  0x1a7  Hammer Bro                     100%       PNL_HBRS_100                        0   30
+  424  0x1a8  Boomerang Bro                  100%       PNL_BBRS_100                        0   30
+  425  0x1a9  Fire Bro                       100%       PNL_FBRS_100                        0   30
+  426  0x1aa  Ice Bro                        100%       PNL_IBRS_100                        0   30
+  427  0x1ab  Juggler Bro                    100%       PNL_JHBRS_100                       0   30
+  428  0x1ac  Circus Bro                     100%       PNL_JBBRS_100                       0   30
+  429  0x1ad  Sledge Bro                     100%       PNL_MBRS_100                        0   30
+  430  0x1ae  Kamek                          100%       PNL_KMK_100                         0  300
+  431  0x1af  Blooper                        100%       PNL_GES_100                         0   10
+  432  0x1b0  Boo                            100%       PNL_TRS_100                         0   10
+  433  0x1b1  Fuzzy                          100%       PNL_CBN_100                         0   10
+  434  0x1b2  Scaredy Rat                    100%       PNL_CHU_100                         0   10
+  435  0x1b3  Ninji                          100%       PNL_HKN_100                         0   10
+  436  0x1b4  Rocky Wrench                   100%       PNL_POO_100                         0   10
+  437  0x1b5  Lava Bubble                    100%       PNL_BBL_100                         0   10
+  438  0x1b6  Dino Rhino                     100%       PNL_LIT_100                         0   10
+  439  0x1b7  Morton                         100%       PNL_MTN_100                         0  300
+  440  0x1b8  Iggy                           100%       PNL_IGY_100                         0  300
+  441  0x1b9  Ludwig                         100%       PNL_LDW_100                         0  300
+  442  0x1ba  Wendy                          100%       PNL_WDY_100                         0  300
+  443  0x1bb  Larry                          100%       PNL_LAR_100                         0  300
+  444  0x1bc  Lemmy                          100%       PNL_LMY_100                         0  300
+  445  0x1bd  Roy                            100%       PNL_ROY_100                         0  300
+  446  0x1be  Black Bowser's Castle          100%       PNL_KPA_100                         0  300
+
+================================================================================================
+THING CARDS (real objects)  (29 entries)
+================================================================================================
+   ID    hex  English name                   Painted    Internal name                    PrcA PrcB
+  155  0x09b  Fire Extinguisher              unpainted  PNL_EXTINGUISHER                  300    1
+  156  0x09c  Lemon                          unpainted  PNL_LEMON                         200    1
+  157  0x09d  Bone                           unpainted  PNL_BONE                          300    1
+  158  0x09e  Fan                            unpainted  PNL_FAN                           300    1
+  159  0x09f  Magnifying Glass               unpainted  PNL_LOUPE                         200    1
+  160  0x0a0  Instant Camera                 unpainted  PNL_INSTANT_CAMERA                150    1
+  161  0x0a1  Basin                          unpainted  PNL_TUB                           300    1
+  162  0x0a2  Bottle Opener                  unpainted  PNL_OPENER                        250    1
+  163  0x0a3  Teapot                         unpainted  PNL_TEAPOT                        250    1
+  164  0x0a4  Battery                        unpainted  PNL_BATTERY                       300    1
+  165  0x0a5  Compass                        unpainted  PNL_COMPASS                       150    1
+  166  0x0a6  Cork                           unpainted  PNL_CORK                          200    1
+  167  0x0a7  Washing Machine                unpainted  PNL_WASHER                        300    1
+  168  0x0a8  Washing Machine                unpainted  PNL_WASHER_EU                     300    1
+  169  0x0a9  Lightbulb                      unpainted  PNL_BULB                          150    1
+  170  0x0aa  Salt and Pepper                unpainted  PNL_SALT_AND_PEPPER               150    1
+  171  0x0ab  Charcoal Grill                 unpainted  PNL_BRAZIER                       300    1
+  172  0x0ac  Turnip                         unpainted  PNL_TURNIP                        200    1
+  173  0x0ad  Plunger                        unpainted  PNL_PLUNGER                       150    1
+  174  0x0ae  Hair Dryer                     unpainted  PNL_DRYER                         250    1
+  175  0x0af  Ice Pick                       unpainted  PNL_ICE_PICK                      250    1
+  176  0x0b0  Cat-o-Luck                     unpainted  PNL_LUCKYCAT                      300    1
+  177  0x0b1  Disco Ball                     unpainted  PNL_MIRROR_BALL                   200    1
+  178  0x0b2  Piggy Bank                     unpainted  PNL_PIGGY_BANK                    250    1
+  179  0x0b3  Balloons                       unpainted  PNL_BALLOON                       150    1
+  180  0x0b4  Claw Hammer                    unpainted  PNL_KANADUCHI                     300    1
+  181  0x0b5  Recorder                       unpainted  PNL_RECORDER                      150    1
+  182  0x0b6  Megaphone                      unpainted  PNL_MEGAPHONE                     200    1
+  183  0x0b7  Huey                           unpainted  PNL_PAINKY                        300    1
+
+================================================================================================
+THING CARD REPLICAS (bought at the Prisma Museum/shop)  (58 entries)
+================================================================================================
+   ID    hex  English name                   Painted    Internal name                    PrcA PrcB
+  184  0x0b8  Fire Extinguisher Replica      unpainted  PNL_SMPL_EXTINGUISHER             150   50
+  185  0x0b9  Lemon Replica                  unpainted  PNL_SMPL_LEMON                    100   30
+  186  0x0ba  Bone Replica                   unpainted  PNL_SMPL_BONE                     150   50
+  187  0x0bb  Fan Replica                    unpainted  PNL_SMPL_FAN                      150   50
+  188  0x0bc  Magnifying Glass Replica       unpainted  PNL_SMPL_LOUPE                    100   30
+  189  0x0bd  Instant Camera Replica         unpainted  PNL_SMPL_INSTANT_CAMERA            75   20
+  190  0x0be  Basin Replica                  unpainted  PNL_SMPL_TUB                      150   50
+  191  0x0bf  Bottle Opener Replica          unpainted  PNL_SMPL_OPENER                   125   40
+  192  0x0c0  Teapot Replica                 unpainted  PNL_SMPL_TEAPOT                   125   40
+  193  0x0c1  Battery Replica                unpainted  PNL_SMPL_BATTERY                  150   50
+  194  0x0c2  Compass Replica                unpainted  PNL_SMPL_COMPASS                   75   20
+  195  0x0c3  Cork Replica                   unpainted  PNL_SMPL_CORK                     100   30
+  196  0x0c4  Washing Machine Replica        unpainted  PNL_SMPL_WASHER                   150   50
+  197  0x0c5  Washing Machine Replica        unpainted  PNL_SMPL_WASHER_EU                150   50
+  198  0x0c6  Lightbulb Replica              unpainted  PNL_SMPL_BULB                      75   20
+  199  0x0c7  Salt and Pepper Replica        unpainted  PNL_SMPL_SALT_AND_PEPPER           75   20
+  200  0x0c8  Charcoal Grill Replica         unpainted  PNL_SMPL_BRAZIER                  150   50
+  201  0x0c9  Turnip Replica                 unpainted  PNL_SMPL_TURNIP                   100   30
+  202  0x0ca  Plunger Replica                unpainted  PNL_SMPL_PLUNGER                   75   20
+  203  0x0cb  Hair Dryer Replica             unpainted  PNL_SMPL_DRYER                    125   40
+  204  0x0cc  Ice Pick Replica               unpainted  PNL_SMPL_ICE_PICK                 125   40
+  205  0x0cd  Cat-o-Luck Replica             unpainted  PNL_SMPL_LUCKYCAT                 150   50
+  206  0x0ce  Disco Ball Replica             unpainted  PNL_SMPL_MIRROR_BALL              100   30
+  207  0x0cf  Piggy Bank Replica             unpainted  PNL_SMPL_PIGGY_BANK               100   30
+  208  0x0d0  Balloons Replica               unpainted  PNL_SMPL_BALLOON                   75   20
+  209  0x0d1  Claw Hammer Replica            unpainted  PNL_SMPL_KANADUCHI                150   50
+  210  0x0d2  Recorder Replica               unpainted  PNL_SMPL_RECORDER                  75   20
+  211  0x0d3  Megaphone Replica              unpainted  PNL_SMPL_MEGAPHONE                100   30
+  212  0x0d4  Huey Replica                   unpainted  PNL_SMPL_PAINKY                   150   50
+  214  0x0d6  Fire Extinguisher Replica      100%       PNL_SMPL_EXTINGUISHER_100         150   50
+  215  0x0d7  Lemon Replica                  100%       PNL_SMPL_LEMON_100                100   30
+  216  0x0d8  Bone Replica                   100%       PNL_SMPL_BONE_100                 150   50
+  217  0x0d9  Fan Replica                    100%       PNL_SMPL_FAN_100                  150   50
+  218  0x0da  Magnifying Glass Replica       100%       PNL_SMPL_LOUPE_100                100   30
+  219  0x0db  Instant Camera Replica         100%       PNL_SMPL_INSTANT_CAMERA_100        75   20
+  220  0x0dc  Basin Replica                  100%       PNL_SMPL_TUB_100                  150   50
+  221  0x0dd  Bottle Opener Replica          100%       PNL_SMPL_OPENER_100               125   40
+  222  0x0de  Teapot Replica                 100%       PNL_SMPL_TEAPOT_100               125   40
+  223  0x0df  Battery Replica                100%       PNL_SMPL_BATTERY_100              150   50
+  224  0x0e0  Compass Replica                100%       PNL_SMPL_COMPASS_100               75   20
+  225  0x0e1  Cork Replica                   100%       PNL_SMPL_CORK_100                 100   30
+  226  0x0e2  Washing Machine Replica        100%       PNL_SMPL_WASHER_100               150   50
+  227  0x0e3  Washing Machine Replica        100%       PNL_SMPL_WASHER_EU_100            150   50
+  228  0x0e4  Lightbulb Replica              100%       PNL_SMPL_BULB_100                  75   20
+  229  0x0e5  Salt and Pepper Replica        100%       PNL_SMPL_SALT_AND_PEPPER_100       75   20
+  230  0x0e6  Charcoal Grill Replica         100%       PNL_SMPL_BRAZIER_100              150   50
+  231  0x0e7  Turnip Replica                 100%       PNL_SMPL_TURNIP_100               100   30
+  232  0x0e8  Plunger Replica                100%       PNL_SMPL_PLUNGER_100               75   20
+  233  0x0e9  Hair Dryer Replica             100%       PNL_SMPL_DRYER_100                125   40
+  234  0x0ea  Ice Pick Replica               100%       PNL_SMPL_ICE_PICK_100             125   40
+  235  0x0eb  Cat-o-Luck Replica             100%       PNL_SMPL_LUCKYCAT_100             150   50
+  236  0x0ec  Disco Ball Replica             100%       PNL_SMPL_MIRROR_BALL_100          100   30
+  237  0x0ed  Piggy Bank Replica             100%       PNL_SMPL_PIGGY_BANK_100           100   30
+  238  0x0ee  Balloons Replica               100%       PNL_SMPL_BALLOON_100               75   20
+  239  0x0ef  Claw Hammer Replica            100%       PNL_SMPL_KANADUCHI_100            150   50
+  240  0x0f0  Recorder Replica               100%       PNL_SMPL_RECORDER_100              75   20
+  241  0x0f1  Megaphone Replica              100%       PNL_SMPL_MEGAPHONE_100            100   30
+  242  0x0f2  Huey Replica                   100%       PNL_SMPL_PAINKY_100               150   50
